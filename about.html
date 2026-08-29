@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple — About</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f0f0f;
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(15, 15, 15, 0.92);
+      border-bottom: 1px solid #262626;
+      backdrop-filter: blur(10px);
+    }
+
+    .topnav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .topnav nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .topnav nav a {
+      color: #a3a3a3;
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .topnav nav a:hover { color: #fff; background: #171717; }
+    .topnav nav a.active { color: #0f0f0f; background: #fff; }
+
+    main {
+      flex: 1;
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 3rem 2rem 4rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      margin-bottom: 1.25rem;
+    }
+
+    p {
+      color: #a3a3a3;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #0f0f0f;
+      padding: 0.9rem 2rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .btn:hover { transform: translateY(-2px); opacity: 0.9; }
+
+    footer {
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #525252;
+    }
+  </style>
+</head>
+<body>
+  <header class="topnav">
+    <div class="topnav-inner">
+      <a class="logo" href="index.html">Simple</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>About</h1>
+    <p>Simple is a tiny three-page site: a landing page plus two sub pages. It exists to show how far a consistent header, type scale, and a few links can go.</p>
+    <p>There is no framework and no JavaScript. Each page is a standalone HTML file so you can copy, tweak, or replace the copy without touching a build tool.</p>
+    <a href="index.html" class="btn">Back home</a>
+  </main>
+
+  <footer>
+    © 2026 Simple. All rights reserved.
+  </footer>
+</body>
+</html>

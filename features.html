@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple — Features</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f0f0f;
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(15, 15, 15, 0.92);
+      border-bottom: 1px solid #262626;
+      backdrop-filter: blur(10px);
+    }
+
+    .topnav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .topnav nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .topnav nav a {
+      color: #a3a3a3;
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .topnav nav a:hover { color: #fff; background: #171717; }
+    .topnav nav a.active { color: #0f0f0f; background: #fff; }
+
+    main {
+      flex: 1;
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 3rem 2rem 4rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      margin-bottom: 0.75rem;
+    }
+
+    .lead {
+      font-size: 1.15rem;
+      color: #a3a3a3;
+      max-width: 520px;
+      line-height: 1.6;
+      margin-bottom: 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: #171717;
+      border: 1px solid #262626;
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: #a3a3a3;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #525252;
+    }
+  </style>
+</head>
+<body>
+  <header class="topnav">
+    <div class="topnav-inner">
+      <a class="logo" href="index.html">Simple</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Features</h1>
+    <p class="lead">Everything you need to ship a small multi-page site without extra tooling.</p>
+
+    <div class="grid">
+      <article class="card">
+        <h2>Minimal markup</h2>
+        <p>Plain HTML pages that load instantly and stay easy to edit by hand.</p>
+      </article>
+      <article class="card">
+        <h2>Shared look</h2>
+        <p>The same dark theme, type, and navigation across home and both sub pages.</p>
+      </article>
+      <article class="card">
+        <h2>Responsive</h2>
+        <p>Layouts flex from phone to desktop with fluid type and a simple card grid.</p>
+      </article>
+      <article class="card">
+        <h2>No build step</h2>
+        <p>Open the files locally or drop them on any static host. That is the whole stack.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Simple. All rights reserved.
+  </footer>
+</body>
+</html>
